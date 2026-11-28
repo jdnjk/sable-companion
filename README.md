@@ -1,6 +1,6 @@
 # Sable Companion
 
-[![Sable Companion 1.21.x](https://img.shields.io/maven-metadata/v?metadataUrl=https%3A%2F%2Fmaven.ryanhcode.dev%2Freleases%2Fdev%2Fryanhcode%2Fsable-companion%2Fsable-companion-common-1.21.1%2Fmaven-metadata.xml&label=Sable%20Companion%201.21.x)]([-1.21.1/](https://maven.ryanhcode.dev/releases/dev/ryanhcode/sable-companion/sable-companion-common-1.21.1/))
+[![Sable Companion 26.3](https://img.shields.io/maven-metadata/v?metadataUrl=https%3A%2F%2Fmaven.ryanhcode.dev%2Freleases%2Fdev%2Fryanhcode%2Fsable-companion%2Fsable-companion-common-26.3%2Fmaven-metadata.xml&label=Sable%20Companion%2026.3)]([-26.3/](https://maven.ryanhcode.dev/releases/dev/ryanhcode/sable-companion/sable-companion-common-26.3/))
 
 Companion is an extremely lightweight library for making mods compatible with [Sable](https://github.com/ryanhcode/sable).
 It is intended to be included or JiJ'd into mods, and contains a safe default implementation of all methods which is overridden by Sable when installed.
@@ -27,7 +27,7 @@ repositories {
 }
 
 dependencies {
-    jarJar(api("dev.ryanhcode.sable-companion:sable-companion-common-1.21.1:[${project.sable_companion_version},)")) {
+    jarJar(api("dev.ryanhcode.sable-companion:sable-companion-common-26.3:[${project.sable_companion_version},)")) {
         version {
             prefer(project.sable_companion_version)
         }
@@ -55,7 +55,7 @@ repositories {
 }
 
 dependencies {
-    include(modApi("dev.ryanhcode.sable-companion:sable-companion-fabric-1.21.1:${project.sable_companion_version}"))
+    include(modApi("dev.ryanhcode.sable-companion:sable-companion-fabric-26.3:${project.sable_companion_version}"))
 }
 ```
 
@@ -79,7 +79,7 @@ repositories {
 }
 
 dependencies {
-    api("dev.ryanhcode.sable-companion:sable-companion-common-1.21.1:${project.sable_companion_version}")
+    api("dev.ryanhcode.sable-companion:sable-companion-common-26.3:${project.sable_companion_version}")
 }
 ```
 

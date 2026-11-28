@@ -1,10 +1,10 @@
 [versions]
-java-version = "21"
+java-version = "25"
 
-minecraft = "1.21.1"
+minecraft = "26.3"
 
 # https://fabricmc.net/develop/
-loom = "1.16.+"
+loom = "1.19.6"
 
 [libraries]
 minecraft = { module = "com.mojang:minecraft", version.ref = "minecraft" }
